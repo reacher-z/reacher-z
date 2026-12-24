@@ -6,7 +6,8 @@ PhD student at **University of British Columbia** · Affiliated with **Vector In
 [![Research Program](https://img.shields.io/badge/Research-Program-6155F5?style=flat&logo=semantic-scholar&logoColor=white)](https://yuxuan.world/research/)
 [![X](https://img.shields.io/badge/X-@ReacherZhang-000000?style=flat&logo=x&logoColor=white)](https://x.com/ReacherZhang)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-AF52DE?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=CTY_8xgAAAAJ)
-[![BibTeX](https://img.shields.io/badge/BibTeX-CITEME.bib-34C759?style=flat&logo=latex&logoColor=white)](https://github.com/reacher-z/citation)
+[![Citation Hub](https://img.shields.io/badge/Citation%20Hub-yuxuan.world%2Fcitation-34C759?style=flat&logo=latex&logoColor=white)](https://yuxuan.world/citation/)
+[![HF Citation Dataset](https://img.shields.io/badge/HF%20Dataset-agentic--ai--citations-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/datasets/xyz-harbor/agentic-ai-citations)
 
 ---
 
