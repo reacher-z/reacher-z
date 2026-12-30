@@ -11,6 +11,19 @@ PhD student at **University of British Columbia** · Affiliated with **Vector In
 
 ---
 
+### Can agents improve their own harnesses?
+
+[RSIBench](https://rsigym.org/) lets an agent revise the code that controls how it uses tools and context while keeping model weights fixed. The test is whether those changes help on unseen tasks. Compare the [results](https://rsigym.org/#results) with the [task descriptions](https://rsigym.org/tasks/), or start with the [code](https://github.com/AgentExams/RSIBench) and [paper](https://arxiv.org/abs/2612.41450).
+
+### Explore by research question
+
+- **Information retrieval** · When should a model search, and how should it weigh the evidence? [From Search to Decision](https://arxiv.org/abs/2611.14149) surveys how post-training shapes six information-seeking capabilities.
+- **Multilingual Wikipedia** · Which facts are missing from the English article? Explore [WikiGap’s bundled examples](https://github.com/reacher-z/WikiGap/tree/main/json) alongside the [interface study](https://arxiv.org/abs/2505.24195).
+- **Embodied AI** · How do speech and actions line up in multiplayer Minecraft? [PLAICraft](https://www.plaicraft.ai/) synchronizes video, game audio, microphone audio, mouse input and keystrokes. [Dataset paper](https://arxiv.org/abs/2505.12707)
+- **Computer vision** · How do you build a hairstyle recommendation dataset from CelebA? See the [CelebHair data collection pipeline](https://github.com/reacher-z/CelebHair) and [paper](https://arxiv.org/abs/2104.06885).
+
+---
+
 ### EMNLP 2026
 
 - **WebWorld**, [OpenSkill](https://arxiv.org/abs/2606.06741), and [VGI-BENCH](https://arxiv.org/abs/2608.19583)
