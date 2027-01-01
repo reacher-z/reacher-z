@@ -15,6 +15,14 @@ PhD student at **University of British Columbia** · Affiliated with **Vector In
 
 [RSIBench](https://rsigym.org/) lets an agent revise the code that controls how it uses tools and context while keeping model weights fixed. The test is whether those changes help on unseen tasks. Compare the [results](https://rsigym.org/#results) with the [task descriptions](https://rsigym.org/tasks/), or start with the [code](https://github.com/AgentExams/RSIBench) and [paper](https://arxiv.org/abs/2612.41450).
 
+### [Three small tests for AI systems](https://github.com/reacher-z/reacher-z/blob/main/reading-lab.md)
+
+Try these pencil-and-paper exercises, then reveal the answers.
+
+- [Peer review](https://github.com/reacher-z/reacher-z/blob/main/reading-lab.md#peer-review) · Which part of a reviewer’s criticism can you disprove from two sentences? [PremiseCheck](https://arxiv.org/abs/2610.21046)
+- [Search](https://github.com/reacher-z/reacher-z/blob/main/reading-lab.md#search) · Two queries return six results. How many documents do you need to encode? [CompRank](https://arxiv.org/abs/2606.11700)
+- [Coding agents](https://github.com/reacher-z/reacher-z/blob/main/reading-lab.md#coding-agents) · Can you save 40 steps without cutting off a successful run? [StopLoss](https://arxiv.org/abs/2610.25525)
+
 ### Explore by research question
 
 - **Information retrieval** · When should a model search, and how should it weigh the evidence? [From Search to Decision](https://arxiv.org/abs/2611.14149) surveys how post-training shapes six information-seeking capabilities.
